@@ -111,3 +111,25 @@ This setup ensures **scalability, global edge performance, and seamless integrat
 │ ├── controllers
 │ ├── models
 │ └── routes
+
+---
+
+
+## 🖥️ How to Run the Project Locally  
+
+To run the project locally on your system, follow these steps:  
+
+1. Open **VS Code** and launch a terminal.  
+
+### Frontend (Next.js)  
+```bash
+cd frontend
+npm install
+npm run dev
+
+### Backend (Node.js)  
+```bash
+cd backend
+npm install
+npm start
+
