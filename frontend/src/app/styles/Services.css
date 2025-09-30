@@ -1,0 +1,346 @@
+.services .services-grid {
+  margin-bottom: 5rem;
+}
+
+.services .services-grid .featured-service-card {
+  background: linear-gradient(135deg, var(--surface-color) 0%, color-mix(in srgb, var(--accent-color), transparent 97%) 100%);
+  border-radius: 20px;
+  padding: 3rem;
+  text-align: center;
+  position: relative;
+  height: 100%;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 90%);
+  transition: all 0.4s ease;
+  box-shadow: 0 8px 30px color-mix(in srgb, var(--default-color), transparent 93%);
+}
+
+.services .services-grid .featured-service-card .service-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), #ff6b6b 20%));
+  color: var(--contrast-color);
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: 0 4px 15px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.services .services-grid .featured-service-card .service-icon-large {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), #4facfe 30%));
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem auto 1.5rem;
+  transition: transform 0.4s ease;
+}
+
+.services .services-grid .featured-service-card .service-icon-large i {
+  font-size: 2rem;
+  color: var(--contrast-color);
+}
+
+.services .services-grid .featured-service-card h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--heading-color);
+}
+
+.services .services-grid .featured-service-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  margin-bottom: 2rem;
+}
+
+.services .services-grid .featured-service-card .feature-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.services .services-grid .featured-service-card .feature-highlights .highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.services .services-grid .featured-service-card .feature-highlights .highlight-item i {
+  color: var(--accent-color);
+  font-size: 1.1rem;
+}
+
+.services .services-grid .featured-service-card .feature-highlights .highlight-item span {
+  font-size: 0.95rem;
+  color: var(--default-color);
+  font-weight: 500;
+}
+
+.services .services-grid .featured-service-card .btn-primary {
+  background: linear-gradient(135deg, var(--accent-color), color-mix(in srgb, var(--accent-color), #667eea 30%));
+  border: none;
+  color: var(--contrast-color);
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.services .services-grid .featured-service-card .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--accent-color), transparent 60%);
+  color: var(--contrast-color);
+}
+
+.services .services-grid .featured-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px color-mix(in srgb, var(--default-color), transparent 88%);
+}
+
+.services .services-grid .featured-service-card:hover .service-icon-large {
+  transform: scale(1.1);
+}
+
+.services .services-grid .service-card {
+  background: var(--surface-color);
+  border-radius: 16px;
+  padding: 2rem;
+  height: 100%;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px color-mix(in srgb, var(--default-color), transparent 95%);
+}
+
+.services .services-grid .service-card .service-icon {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-color), transparent 85%), color-mix(in srgb, var(--accent-color), transparent 90%));
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.services .services-grid .service-card .service-icon i {
+  font-size: 1.5rem;
+  color: var(--accent-color);
+}
+
+.services .services-grid .service-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--heading-color);
+}
+
+.services .services-grid .service-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  margin-bottom: 1.5rem;
+}
+
+.services .services-grid .service-card .service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.services .services-grid .service-card .service-link i {
+  transition: transform 0.3s ease;
+}
+
+.services .services-grid .service-card .service-link:hover {
+  color: var(--heading-color);
+}
+
+.services .services-grid .service-card .service-link:hover i {
+  transform: translateX(4px);
+}
+
+.services .services-grid .service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px color-mix(in srgb, var(--default-color), transparent 90%);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 80%);
+}
+
+.services .services-grid .service-card:hover .service-icon {
+  transform: scale(1.1);
+}
+
+.services .services-tabs .nav-pills {
+  background: color-mix(in srgb, var(--accent-color), transparent 95%);
+  border-radius: 50px;
+  padding: 8px;
+  display: inline-flex;
+  margin: 0 auto;
+}
+
+.services .services-tabs .nav-pills .nav-item .nav-link {
+  background: transparent;
+  border: none;
+  color: var(--default-color);
+  padding: 12px 28px;
+  border-radius: 40px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin: 0;
+}
+
+.services .services-tabs .nav-pills .nav-item .nav-link.active {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  box-shadow: 0 4px 15px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.services .services-tabs .nav-pills .nav-item .nav-link:hover:not(.active) {
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+}
+
+.services .services-tabs .tab-service-card {
+  background: var(--surface-color);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  height: 100%;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px color-mix(in srgb, var(--default-color), transparent 95%);
+}
+
+.services .services-tabs .tab-service-card .service-icon {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-color), transparent 85%), color-mix(in srgb, var(--accent-color), transparent 90%));
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.services .services-tabs .tab-service-card .service-icon i {
+  font-size: 1.6rem;
+  color: var(--accent-color);
+}
+
+.services .services-tabs .tab-service-card h5 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--heading-color);
+}
+
+.services .services-tabs .tab-service-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  margin-bottom: 2rem;
+}
+
+.services .services-tabs .tab-service-card .tab-service-link {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 20px;
+  border: 2px solid var(--accent-color);
+  border-radius: 8px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.services .services-tabs .tab-service-card .tab-service-link:hover {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.services .services-tabs .tab-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px color-mix(in srgb, var(--default-color), transparent 88%);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.services .services-tabs .tab-service-card:hover .service-icon {
+  transform: scale(1.1);
+}
+
+@media (max-width: 992px) {
+  .services .services-grid .featured-service-card {
+    margin-bottom: 2rem;
+    padding: 2.5rem 2rem;
+  }
+
+  .services .services-grid .featured-service-card .feature-highlights {
+    margin-bottom: 2rem;
+  }
+
+  .services .services-tabs .nav-pills {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .services .services-tabs .nav-pills .nav-item {
+    width: 100%;
+  }
+
+  .services .services-tabs .nav-pills .nav-item .nav-link {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .services .services-grid {
+    margin-bottom: 4rem;
+  }
+
+  .services .services-grid .featured-service-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .services .services-grid .featured-service-card .service-icon-large {
+    width: 70px;
+    height: 70px;
+  }
+
+  .services .services-grid .featured-service-card .service-icon-large i {
+    font-size: 1.8rem;
+  }
+
+  .services .services-grid .featured-service-card h3 {
+    font-size: 1.5rem;
+  }
+
+  .services .services-grid .featured-service-card .feature-highlights .highlight-item {
+    justify-content: flex-start;
+  }
+
+  .services .services-grid .service-card {
+    padding: 1.5rem;
+  }
+
+  .services .services-tabs .tab-service-card {
+    padding: 2rem 1.5rem;
+  }
+}
